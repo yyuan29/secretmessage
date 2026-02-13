@@ -18,7 +18,8 @@ First download the contents of this git repo to your computer.
 > To download content from github, you need to run the `git clone` command and then `cd` into the downloaded folder.
 > The commands to do that will look something like
 > ```
-> $ git clone https://github.com/mikeizbicki/lab-encodings
+> $ git clone https://github.com/yyuan29/secretmessage.git
+
 > $ cd lab-encodings
 > ```
 > Then you can verify that everything is working correctly by running `ls` to see the contents of your current working directory.
